@@ -1,0 +1,13 @@
+group,category,count,percent
+direction,LSTM lower by >10 mm,291,60.0
+direction,Within +/-10 mm,117,24.123711340206185
+direction,LSTM higher by >10 mm,77,15.876288659793815
+absolute_difference_mm,<=10,117,24.123711340206185
+absolute_difference_mm,10-50,154,31.75257731958763
+absolute_difference_mm,50-100,42,8.65979381443299
+absolute_difference_mm,100-500,102,21.030927835051546
+absolute_difference_mm,500-1000,30,6.185567010309279
+absolute_difference_mm,>1000,40,8.24742268041237
+fold_difference,LSTM <0.5x observed,293,60.41237113402062
+fold_difference,Within factor of 2,66,13.608247422680412
+fold_difference,LSTM >2x observed,126,25.97938144329897

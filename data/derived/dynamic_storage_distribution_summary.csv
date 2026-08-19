@@ -1,0 +1,15 @@
+metric,value
+paired_basins,485.0
+observed_median_mm,41.53220240423041
+lstm_median_mm,8.317121187221002
+median_difference_lstm_minus_obs_mm,-30.594078059342376
+mean_difference_lstm_minus_obs_mm,-709.4734006006188
+median_ratio_lstm_over_obs,0.20135756182044806
+percent_lstm_lower_than_observed,69.0721649484536
+percent_lstm_higher_than_observed,30.927835051546392
+percent_within_10_mm,24.123711340206185
+percent_within_factor_2,13.608247422680412
+percent_absolute_difference_gt_100_mm,35.4639175257732
+percent_absolute_difference_gt_1000_mm,8.24742268041237
+spearman_correlation,-0.07726447017293628
+pearson_log10_correlation,-0.04610974212311988

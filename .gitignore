@@ -1,0 +1,10 @@
+# Local inputs and reproducible build products
+outputs/
+data/raw/
+*.p
+
+# Python and Jupyter state
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
