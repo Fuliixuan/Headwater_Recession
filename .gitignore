@@ -1,7 +1,9 @@
-# Local inputs and reproducible build products
+# Reproducible build products and incomplete downloads
 outputs/
-data/raw/
+data/raw/downloads/
+*.part
 *.p
+!data/raw/lstm/test_results.p
 
 # Python and Jupyter state
 __pycache__/

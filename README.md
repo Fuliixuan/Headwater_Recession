@@ -13,6 +13,8 @@ United States.
 - `notebooks/reproduce_analysis.ipynb` — one output-free, cell-by-cell
   reproduction guide covering data placement, loading, fitting, diagnostics,
   and maps.
+- `data/raw/` — the 674 CAMELS-US observed-flow files used by the workflow,
+  `camels_topo.txt`, a state-boundary GeoJSON, and the selected R0 LSTM result.
 - `data/derived/` — compact, publication-ready derived tables used to support
   the reported comparison and PCA diagnostics; no raw CAMELS or model input is
   redistributed.
@@ -33,8 +35,9 @@ The accompanying model-evaluation table,
 `data/derived/model_evaluation/r0_test_metrics.csv`, records the selected R0
 baseline on 671 CAMELS test basins. Its median test NSE is 0.7093 (669 basins
 with finite NSE), which is higher than the available R1–R3 overall medians.
-The corresponding `test_results.p` is a local input only: it must remain at
-`data/raw/lstm/test_results.p` and is deliberately excluded from GitHub.
+The corresponding `test_results.p` is included at
+`data/raw/lstm/test_results.p`, so the notebook can run after installing the
+dependencies.
 
 ![Dynamic-storage diagnostics](figures/dynamic_storage_distribution_diagnostics.png)
 
@@ -46,19 +49,19 @@ Create an environment with Python 3.10+ and install the dependencies:
 python -m pip install -r requirements.txt
 ```
 
-Download the three public inputs (CAMELS observations, CAMELS topography, and
-state boundaries) into the expected local layout:
+The repository already includes the inputs required by the notebook. To refresh
+the three public inputs (CAMELS observations, CAMELS topography, and state
+boundaries) from their sources, run:
 
 ```bash
 python scripts/download_public_inputs.py
 ```
 
-This downloads a 3.4 GB CAMELS archive, extracts only the 693 observed-flow
+This downloads a 3.4 GB CAMELS archive, extracts only the 674 observed-flow
 files needed by the analysis (about 0.24 GB), and removes the archive unless
-`--keep-archive` is supplied. The public inputs are deliberately ignored by
-Git; they are too large for a normal GitHub repository.
+`--keep-archive` is supplied.
 
-The workflow needs four inputs that are intentionally not committed:
+The notebook uses these bundled inputs:
 
 | Environment variable | Expected content |
 | --- | --- |
@@ -67,9 +70,9 @@ The workflow needs four inputs that are intentionally not committed:
 | `LSTM_RESULTS_FILE` | Pickled LSTM daily-runoff results with `QObs(mm/d)_sim`. |
 | `US_STATES_FILE` | State-boundary GeoJSON for the background map. |
 
-For the notebook, put your own LSTM output at
-`data/raw/lstm/test_results.p`. It must unpickle to the structure illustrated
-in the notebook's **LSTM input example** section.
+The bundled R0 LSTM output must unpickle to the structure illustrated in the
+notebook's **LSTM input example** section. Replace it only if you intentionally
+want to reproduce a different model run.
 
 Set the locations and run:
 
@@ -88,11 +91,11 @@ It writes regenerated tables and figures to `KIRCHNER_OUTPUT_DIR` (default:
 
 ## Data provenance and scope
 
-This repository contains derived results only. Obtain CAMELS-US streamflow and
-attributes from their original distributor, and supply LSTM results only when
-you have permission to share and use them. The saved tables have enough fields
-to inspect the reported basin-level results, but they do not replace source data
-or the original model run.
+This repository contains the CAMELS-US observed-flow subset used by the
+workflow, its topographic attributes, a state-boundary GeoJSON, the selected
+R0 model result, and derived results. Cite CAMELS-US when using the data; the
+saved tables support inspection of the reported basin-level results but do not
+replace the original model-training workflow.
 
 No licence file is included because release rights were not supplied with the
 folder. Add an explicit licence before making this repository public.
