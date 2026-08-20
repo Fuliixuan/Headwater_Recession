@@ -81,7 +81,7 @@ The notebook uses these bundled inputs:
 | --- | --- |
 | `CAMELS_OBS_ROOT` | Root containing daily CAMELS-US observed streamflow files. |
 | `CAMELS_TOPO_FILE` | CAMELS topographic attributes file (`camels_topo.txt`). |
-| `LSTM_RESULTS_FILE` | Pickled LSTM daily-runoff results with `QObs(mm/d)_sim`. |
+| `LSTM_RESULTS_FILE` | Pickled LSTM daily-runoff results with `QObs_mm_d_sim`. |
 | `US_STATES_FILE` | State-boundary GeoJSON for the background map. |
 
 The bundled R0 LSTM output must unpickle to the structure illustrated in the

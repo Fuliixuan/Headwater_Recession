@@ -39,7 +39,7 @@ OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
 START_DATE = "2012-01-01"
 END_DATE = "2014-12-31"
-LSTM_VARIABLE = "QObs(mm/d)_sim"
+LSTM_VARIABLE = "QObs_mm_d_sim"
 
 # Common recession-analysis settings copied from the original LSTM workflow.
 DT_DAY = 1.0
