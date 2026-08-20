@@ -39,6 +39,20 @@ The corresponding `test_results.p` is included at
 `data/raw/lstm/test_results.p`, so the notebook can run after installing the
 dependencies.
 
+### Optional R2 (Snow17/RAIM) comparison
+
+`data/raw/lstm/test_results_R2_seed42.p` is also included as an optional
+comparison result. R2 retains the standard meteorological inputs and adds the
+Snow17/RAIM-derived `raim_mm_day` and `raim_minus_prcp_mm_day` inputs; this
+allows the same recession workflow to compare the R0 baseline with a model
+that has the RAIM augmentation. It is the seed-42, 671-basin locked-test
+result (median NSE: 0.7072). To run the notebook with R2 instead, change
+`LSTM_RESULTS_FILE` in its configuration cell to this filename.
+
+For the RAIM/Snow17 feature-generation workflow, model configurations, and
+the broader experiment context, see
+[Fuliixuan/RAIM_LSTM](https://github.com/Fuliixuan/RAIM_LSTM).
+
 ![Dynamic-storage diagnostics](figures/dynamic_storage_distribution_diagnostics.png)
 
 ## Reproduce the analysis

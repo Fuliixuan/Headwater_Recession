@@ -4,6 +4,7 @@ data/raw/downloads/
 *.part
 *.p
 !data/raw/lstm/test_results.p
+!data/raw/lstm/test_results_R2_seed42.p
 
 # Python and Jupyter state
 __pycache__/
