@@ -1,0 +1,2 @@
+gauge_id,n_et_days,P_total_mm,Q_obs_total_mm,P_minus_Q_obs_mm,PET_total_mm,et_scale,flag
+08271000,3259,5725.1455,2955.763419825,2769.3818799348096,12453.85,0.2223715461431452,ok

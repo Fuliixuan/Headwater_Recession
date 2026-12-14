@@ -1,0 +1,2 @@
+source,gauge_id,alpha,fit_status_w,n_bins_w,n_epsilon_days_w,ln_a_w,a_w,b_low_w,b_high_w,q_bar_mm_day_w,ln_sigma_w,r2_log_epsilon_bin_w,r2_log_epsilon_daily_w,fit_cost_w,fit_success_w
+Observed,08271000,0.25,ok,54,241,-3.519652178117818,0.0296097322898219,1.980926837411144,1.6340172349276854,1.034605707012448,0.81120069259625,0.976969275536958,0.9051247025275656,1.481850479785699,True
